@@ -1,0 +1,10 @@
+---
+doc_id: TRN-D02
+kind: transcript
+company_id: D02
+date: 2032-02-05
+source: Earnings call
+source_type: company
+title: Company D02 earnings call
+---
+Management: Thank you for joining the earnings call of Company D02. Demand in our core segment was healthy during the quarter. We have raised our full-year growth guidance. Order inflows improved and capacity utilisation rose. Analyst: How do you see margins next quarter? Management: We expect margins to improve gradually.

@@ -1,0 +1,10 @@
+---
+doc_id: TRN-F08
+kind: transcript
+company_id: F08
+date: 2032-02-02
+source: Earnings call
+source_type: company
+title: Company F08 earnings call
+---
+Management: Thank you for joining the earnings call of Company F08. Demand in our core segment was healthy during the quarter. We have maintained our full-year growth guidance. Order inflows improved and capacity utilisation rose. Analyst: How do you see margins next quarter? Management: We expect margins to remain under pressure from input costs.

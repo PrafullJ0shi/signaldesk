@@ -1,0 +1,10 @@
+---
+doc_id: TRN-C17
+kind: transcript
+company_id: C17
+date: 2032-01-30
+source: Earnings call
+source_type: company
+title: Company C17 earnings call
+---
+Management: Thank you for joining the earnings call of Company C17. Demand in our core segment was stable during the quarter. We have maintained our full-year growth guidance. Order inflows were flat and pricing remained competitive. Analyst: How do you see margins next quarter? Management: We expect margins to improve gradually.

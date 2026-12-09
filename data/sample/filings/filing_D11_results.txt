@@ -1,0 +1,10 @@
+---
+doc_id: FIL-D11-Q
+kind: results
+company_id: D11
+date: 2032-01-29
+source: Exchange filing
+source_type: exchange
+title: Company D11 quarterly results
+---
+Company D11 (Auto) reported its quarterly results. Revenue from operations grew 8.6% year on year. Profit after tax rose 8.0% year on year. Operating margin stood at 20.8%, down 0.5 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were easing.

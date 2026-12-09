@@ -1,0 +1,10 @@
+---
+doc_id: MACRO-CPI
+kind: macro
+company_id: MARKET
+date: 2032-02-03
+source: Statistics release
+source_type: regulator
+title: Inflation print
+---
+Retail inflation eased to 4.6% in the latest month from 4.9% in the previous month, led by lower food prices.

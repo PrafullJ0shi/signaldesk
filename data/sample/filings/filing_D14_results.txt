@@ -1,0 +1,10 @@
+---
+doc_id: FIL-D14-Q
+kind: results
+company_id: D14
+date: 2032-02-04
+source: Exchange filing
+source_type: exchange
+title: Company D14 quarterly results
+---
+Company D14 (FMCG) reported its quarterly results. Revenue from operations grew 0.5% year on year. Profit after tax rose 3.6% year on year. Operating margin stood at 13.3%, down 1.9 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were elevated.

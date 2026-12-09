@@ -1,0 +1,10 @@
+---
+doc_id: FIL-F08-Q
+kind: results
+company_id: F08
+date: 2032-01-31
+source: Exchange filing
+source_type: exchange
+title: Company F08 quarterly results
+---
+Company F08 (Pharma) reported its quarterly results. Revenue from operations grew 6.7% year on year. Profit after tax rose 13.2% year on year. Operating margin stood at 14.7%, down 0.3 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were easing.

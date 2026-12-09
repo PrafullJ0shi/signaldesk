@@ -1,0 +1,49 @@
+company_id,name,sector,beta_hint
+A02,Company A02,Banking,1.08
+A05,Company A05,IT Services,1.03
+A08,Company A08,Pharma,0.72
+A11,Company A11,Auto,1.09
+A14,Company A14,FMCG,0.61
+A17,Company A17,Energy,1.05
+A20,Company A20,Metals,1.2
+A23,Company A23,Cement,0.96
+B02,Company B02,Banking,1.24
+B05,Company B05,IT Services,0.88
+B08,Company B08,Pharma,0.79
+B11,Company B11,Auto,1.19
+B14,Company B14,FMCG,0.6
+B17,Company B17,Energy,1.06
+B20,Company B20,Metals,1.13
+B23,Company B23,Cement,0.95
+C02,Company C02,Banking,1.19
+C05,Company C05,IT Services,0.8
+C08,Company C08,Pharma,0.66
+C11,Company C11,Auto,1.17
+C14,Company C14,FMCG,0.56
+C17,Company C17,Energy,1.0
+C20,Company C20,Metals,1.2
+C23,Company C23,Cement,0.94
+D02,Company D02,Banking,0.98
+D05,Company D05,IT Services,0.9
+D08,Company D08,Pharma,0.73
+D11,Company D11,Auto,1.05
+D14,Company D14,FMCG,0.63
+D17,Company D17,Energy,1.09
+D20,Company D20,Metals,1.25
+D23,Company D23,Cement,1.1
+E02,Company E02,Banking,1.2
+E05,Company E05,IT Services,0.83
+E08,Company E08,Pharma,0.65
+E11,Company E11,Auto,1.13
+E14,Company E14,FMCG,0.57
+E17,Company E17,Energy,1.05
+E20,Company E20,Metals,1.35
+E23,Company E23,Cement,1.12
+F02,Company F02,Banking,1.1
+F05,Company F05,IT Services,0.86
+F08,Company F08,Pharma,0.78
+F11,Company F11,Auto,0.98
+F14,Company F14,FMCG,0.74
+F17,Company F17,Energy,0.9
+F20,Company F20,Metals,1.46
+F23,Company F23,Cement,1.2

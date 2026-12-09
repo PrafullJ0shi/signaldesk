@@ -1,0 +1,10 @@
+---
+doc_id: FIL-B17-Q
+kind: results
+company_id: B17
+date: 2032-01-31
+source: Exchange filing
+source_type: exchange
+title: Company B17 quarterly results
+---
+Company B17 (Energy) reported its quarterly results. Revenue from operations grew -6.5% year on year. Profit after tax fell 5.1% year on year. Operating margin stood at 23.7%, down 3.8 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were elevated.

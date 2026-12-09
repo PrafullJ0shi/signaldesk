@@ -1,0 +1,10 @@
+---
+doc_id: FIL-F20-Q
+kind: results
+company_id: F20
+date: 2032-01-31
+source: Exchange filing
+source_type: exchange
+title: Company F20 quarterly results
+---
+Company F20 (Metals) reported its quarterly results. Revenue from operations grew 4.3% year on year. Profit after tax rose 8.7% year on year. Operating margin stood at 24.7%, up 1.6 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were elevated.

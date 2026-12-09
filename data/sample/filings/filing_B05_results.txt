@@ -1,0 +1,10 @@
+---
+doc_id: FIL-B05-Q
+kind: results
+company_id: B05
+date: 2032-02-01
+source: Exchange filing
+source_type: exchange
+title: Company B05 quarterly results
+---
+Company B05 (IT Services) reported its quarterly results. Revenue from operations grew 9.5% year on year. Profit after tax rose 19.3% year on year. Operating margin stood at 25.1%, up 1.5 percentage points from a year earlier. The company kept net debt broadly unchanged during the quarter. The board noted that input costs were easing.

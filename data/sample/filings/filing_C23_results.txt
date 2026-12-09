@@ -1,0 +1,10 @@
+---
+doc_id: FIL-C23-Q
+kind: results
+company_id: C23
+date: 2032-02-02
+source: Exchange filing
+source_type: exchange
+title: Company C23 quarterly results
+---
+Company C23 (Cement) reported its quarterly results. Revenue from operations grew 6.2% year on year. Profit after tax rose 0.0% year on year. Operating margin stood at 9.8%, up 0.3 percentage points from a year earlier. The company kept net debt broadly unchanged during the quarter. The board noted that input costs were easing.

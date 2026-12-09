@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "signaldesk"
+version = "0.1.0"
+description = "A multi-agent research desk that cites every claim, rejects manipulation and commits calibrated paper-trading forecasts."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Prafull Joshi"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+llm = []
+
+[project.scripts]
+desk = "signaldesk.cli:main"
+signaldesk = "signaldesk.cli:main"
+
+[project.urls]
+Homepage = "https://prafullj0shi.github.io/signaldesk/"
+Repository = "https://github.com/PrafullJ0shi/signaldesk"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+signaldesk = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

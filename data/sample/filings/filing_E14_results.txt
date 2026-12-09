@@ -1,0 +1,10 @@
+---
+doc_id: FIL-E14-Q
+kind: results
+company_id: E14
+date: 2032-01-30
+source: Exchange filing
+source_type: exchange
+title: Company E14 quarterly results
+---
+Company E14 (FMCG) reported its quarterly results. Revenue from operations grew -0.5% year on year. Profit after tax fell 0.2% year on year. Operating margin stood at 23.3%, down 1.6 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were elevated.

@@ -1,0 +1,10 @@
+---
+doc_id: FIL-B08-Q
+kind: results
+company_id: B08
+date: 2032-02-03
+source: Exchange filing
+source_type: exchange
+title: Company B08 quarterly results
+---
+Company B08 (Pharma) reported its quarterly results. Revenue from operations grew 4.9% year on year. Profit after tax fell 1.0% year on year. Operating margin stood at 16.5%, up 0.0 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were easing.

@@ -1,0 +1,10 @@
+---
+doc_id: FIL-D05-Q
+kind: results
+company_id: D05
+date: 2032-02-01
+source: Exchange filing
+source_type: exchange
+title: Company D05 quarterly results
+---
+Company D05 (IT Services) reported its quarterly results. Revenue from operations grew 20.3% year on year. Profit after tax rose 24.7% year on year. Operating margin stood at 12.8%, up 2.8 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were elevated.

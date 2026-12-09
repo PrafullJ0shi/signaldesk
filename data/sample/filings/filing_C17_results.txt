@@ -1,0 +1,10 @@
+---
+doc_id: FIL-C17-Q
+kind: results
+company_id: C17
+date: 2032-01-30
+source: Exchange filing
+source_type: exchange
+title: Company C17 quarterly results
+---
+Company C17 (Energy) reported its quarterly results. Revenue from operations grew 7.9% year on year. Profit after tax rose 10.6% year on year. Operating margin stood at 15.3%, up 1.9 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were elevated.

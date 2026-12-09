@@ -1,0 +1,10 @@
+---
+doc_id: FIL-D17-Q
+kind: results
+company_id: D17
+date: 2032-01-31
+source: Exchange filing
+source_type: exchange
+title: Company D17 quarterly results
+---
+Company D17 (Energy) reported its quarterly results. Revenue from operations grew -0.3% year on year. Profit after tax rose 3.3% year on year. Operating margin stood at 15.8%, down 0.7 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were elevated.

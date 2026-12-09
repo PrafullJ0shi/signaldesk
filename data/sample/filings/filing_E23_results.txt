@@ -1,0 +1,10 @@
+---
+doc_id: FIL-E23-Q
+kind: results
+company_id: E23
+date: 2032-02-04
+source: Exchange filing
+source_type: exchange
+title: Company E23 quarterly results
+---
+Company E23 (Cement) reported its quarterly results. Revenue from operations grew -3.5% year on year. Profit after tax fell 15.3% year on year. Operating margin stood at 16.8%, down 2.3 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were easing.

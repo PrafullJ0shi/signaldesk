@@ -1,0 +1,10 @@
+---
+doc_id: FIL-B23-Q
+kind: results
+company_id: B23
+date: 2032-01-29
+source: Exchange filing
+source_type: exchange
+title: Company B23 quarterly results
+---
+Company B23 (Cement) reported its quarterly results. Revenue from operations grew 7.2% year on year. Profit after tax rose 9.9% year on year. Operating margin stood at 22.9%, up 0.6 percentage points from a year earlier. The company kept net debt broadly unchanged during the quarter. The board noted that input costs were elevated.

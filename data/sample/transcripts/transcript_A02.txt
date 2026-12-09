@@ -1,0 +1,10 @@
+---
+doc_id: TRN-A02
+kind: transcript
+company_id: A02
+date: 2032-02-06
+source: Earnings call
+source_type: company
+title: Company A02 earnings call
+---
+Management: Thank you for joining the earnings call of Company A02. Demand in our core segment was soft during the quarter. We have cut our full-year growth guidance given weaker demand. Order inflows were flat and pricing remained competitive. Analyst: How do you see margins next quarter? Management: We expect margins to improve gradually.
