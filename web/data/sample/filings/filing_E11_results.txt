@@ -1,0 +1,10 @@
+---
+doc_id: FIL-E11-Q
+kind: results
+company_id: E11
+date: 2032-02-04
+source: Exchange filing
+source_type: exchange
+title: Company E11 quarterly results
+---
+Company E11 (Auto) reported its quarterly results. Revenue from operations grew 7.6% year on year. Profit after tax rose 11.3% year on year. Operating margin stood at 25.7%, up 2.0 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were elevated.

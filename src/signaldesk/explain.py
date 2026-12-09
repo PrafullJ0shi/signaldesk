@@ -63,7 +63,7 @@ def company_explanation(company: dict, lang: str = "en") -> str:
             for cid in sup:
                 c = claims[cid]
                 src = ", ".join(sorted({ct["doc_id"] for ct in c["citations"] if ct.get("verified")}))
-                lines.append(f"- {c['text']} [स्रोत: {src}]")
+                lines.append(f"- {_claim_hi(c['text'])} [स्रोत: {src}]")
         if rejected_feed:
             flags = sorted({fl for m in rejected_feed for fl in m["flags"]})
             lines.append("डेस्क ने इन चीज़ों पर भरोसा नहीं किया: " + ", ".join(FLAG_HI.get(x, x) for x in flags) +
@@ -124,3 +124,47 @@ def portfolio_explanation(portfolio: dict, lang: str = "en") -> str:
         lines.append(f"Stress test, {names.get(k, k)}: about {v * 100:+.1f}% on the portfolio.")
     lines.append(DISCLOSURE_EN)
     return "\n".join(lines)
+
+
+import re as _re
+
+_CLAIM_HI = [
+    (r"revenue growth stated in a filing", "फ़ाइलिंग में बताया गया रेवेन्यू ग्रोथ"),
+    (r"profit growth stated in a filing", "फ़ाइलिंग में बताया गया मुनाफ़े का ग्रोथ"),
+    (r"margin change stated in a filing", "फ़ाइलिंग में बताया गया मार्जिन में बदलाव"),
+    (r"guidance raised stated in an earnings-call transcript", "अर्निंग कॉल में बढ़ाया गया गाइडेंस"),
+    (r"guidance cut stated in an earnings-call transcript", "अर्निंग कॉल में घटाया गया गाइडेंस"),
+    (r"demand healthy stated in an earnings-call transcript", "अर्निंग कॉल में माँग को स्वस्थ बताया गया"),
+    (r"demand soft stated in an earnings-call transcript", "अर्निंग कॉल में माँग को कमज़ोर बताया गया"),
+    (r"stated in a filing", "फ़ाइलिंग में बताया गया"),
+    (r"stated in an earnings-call transcript", "अर्निंग कॉल में बताया गया"),
+    (r"beat the index by", "सूचकांक से आगे रहा, अंतर"),
+    (r"lagged the index by", "सूचकांक से पीछे रहा, अंतर"),
+    (r"over 60 trading days", "पिछले 60 ट्रेडिंग दिनों में"),
+    (r"over the last 20 trading days", "पिछले 20 ट्रेडिंग दिनों में"),
+    (r"positive tone in a news item", "एक ख़बर में सकारात्मक लहजा"),
+    (r"negative tone in a news item", "एक ख़बर में नकारात्मक लहजा"),
+    (r"positive tone in a social item", "एक सोशल पोस्ट में सकारात्मक लहजा"),
+    (r"negative tone in a social item", "एक सोशल पोस्ट में नकारात्मक लहजा"),
+    (r"volume is", "कारोबार (volume) है"),
+    (r"its recent average", "हाल के औसत का"),
+    (r"drawdown of", "गिरावट"),
+    (r"within 120 trading days", "120 ट्रेडिंग दिनों के भीतर"),
+    (r"^Macro: policy rate unchanged\.", "अर्थव्यवस्था: पॉलिसी रेपो रेट में कोई बदलाव नहीं।"),
+    (r"^Macro: rate hike\.", "अर्थव्यवस्था: ब्याज दर बढ़ाई गई।"),
+    (r"^Macro: rate cut\.", "अर्थव्यवस्था: ब्याज दर घटाई गई।"),
+]
+
+
+def _claim_hi(text: str) -> str:
+    """Translate the desk's claim phrasing into Hindi; quoted source passages stay in the original."""
+    parts = _re.split(r'(\"[^\"]*\")', text)
+    out = []
+    for part in parts:
+        if part.startswith('"'):
+            out.append(part)
+            continue
+        for pat, rep in _CLAIM_HI:
+            part = _re.sub(pat, rep, part)
+        out.append(part)
+    return "".join(out)

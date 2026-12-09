@@ -1,0 +1,10 @@
+---
+doc_id: FIL-C20-Q
+kind: results
+company_id: C20
+date: 2032-02-03
+source: Exchange filing
+source_type: exchange
+title: Company C20 quarterly results
+---
+Company C20 (Metals) reported its quarterly results. Revenue from operations grew 8.4% year on year. Profit after tax rose 5.1% year on year. Operating margin stood at 19.1%, down 0.7 percentage points from a year earlier. The company kept net debt broadly unchanged during the quarter. The board noted that input costs were elevated.

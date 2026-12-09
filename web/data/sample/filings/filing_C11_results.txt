@@ -1,0 +1,10 @@
+---
+doc_id: FIL-C11-Q
+kind: results
+company_id: C11
+date: 2032-01-29
+source: Exchange filing
+source_type: exchange
+title: Company C11 quarterly results
+---
+Company C11 (Auto) reported its quarterly results. Revenue from operations grew 17.3% year on year. Profit after tax rose 28.9% year on year. Operating margin stood at 11.3%, up 0.6 percentage points from a year earlier. The company kept net debt broadly unchanged during the quarter. The board noted that input costs were elevated.

@@ -1,0 +1,10 @@
+---
+doc_id: FIL-A05-Q
+kind: results
+company_id: A05
+date: 2032-01-29
+source: Exchange filing
+source_type: exchange
+title: Company A05 quarterly results
+---
+Company A05 (IT Services) reported its quarterly results. Revenue from operations grew -9.4% year on year. Profit after tax fell 6.5% year on year. Operating margin stood at 14.4%, down 3.4 percentage points from a year earlier. The company kept net debt broadly unchanged during the quarter. The board noted that input costs were elevated.

@@ -218,7 +218,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     s = sub.add_parser("explain", help="plain-language explanation for one company (English or Hindi)")
     s.add_argument("company")
-    s.add_argument("--results", default="outputs/desk_result.json")
+    s.add_argument("--results", default="outputs/sample/desk_result.json")
     s.add_argument("--lang", choices=["en", "hi"], default="en")
     s.set_defaults(func=cmd_explain)
 
@@ -235,7 +235,7 @@ def build_parser() -> argparse.ArgumentParser:
     s.set_defaults(func=cmd_shock)
 
     s = sub.add_parser("score", help="score a desk result against sealed outcomes")
-    s.add_argument("--results", default="outputs/desk_result.json")
+    s.add_argument("--results", default="outputs/sample/desk_result.json")
     s.add_argument("--outcomes", help="sealed outcomes CSV/JSON or folder")
     s.add_argument("--sealed", help="folder with future_prices.csv and future_index.csv")
     s.add_argument("--data", default=str(DEFAULT_SAMPLE), help="dataset used for the run (for citation checks)")

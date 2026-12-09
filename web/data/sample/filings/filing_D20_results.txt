@@ -1,0 +1,10 @@
+---
+doc_id: FIL-D20-Q
+kind: results
+company_id: D20
+date: 2032-01-30
+source: Exchange filing
+source_type: exchange
+title: Company D20 quarterly results
+---
+Company D20 (Metals) reported its quarterly results. Revenue from operations grew 8.3% year on year. Profit after tax rose 19.3% year on year. Operating margin stood at 11.6%, down 0.3 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were elevated.

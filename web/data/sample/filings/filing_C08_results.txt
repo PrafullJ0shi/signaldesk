@@ -1,0 +1,10 @@
+---
+doc_id: FIL-C08-Q
+kind: results
+company_id: C08
+date: 2032-01-31
+source: Exchange filing
+source_type: exchange
+title: Company C08 quarterly results
+---
+Company C08 (Pharma) reported its quarterly results. Revenue from operations grew 1.3% year on year. Profit after tax fell 4.0% year on year. Operating margin stood at 20.1%, down 0.8 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were easing.

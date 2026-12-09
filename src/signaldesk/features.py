@@ -96,7 +96,7 @@ def price_stats(ds: Dataset, cid: str) -> PriceStats:
     start = dates[max(0, len(dates) - 61)]
     name = ds.companies[cid].name if cid in ds.companies else f"Company {cid}"
     sents = [
-        ("excess60", f"Over the 60 trading days to {dates[-1]} (from {start}), {name} returned {_pct(ps.ret_60)} against the index, an excess return of {_pct(ps.excess_60)}."),
+        ("excess60", f"Over the 60 trading days to {dates[-1]} (from {start}), {name} returned {_pct(ps.ret_60)}; its excess return versus the index was {_pct(ps.excess_60)}."),
         ("excess20", f"Over the last 20 trading days, {name} returned {_pct(ps.ret_20)}, an excess return of {_pct(ps.excess_20)} versus the index."),
         ("vol", f"Annualised volatility of {name} over the last 60 trading days was {ps.vol_60 * 100:.1f}%, with a beta of {ps.beta:.2f} to the index."),
         ("volume", f"Average traded volume of {name} in the last 10 trading days was {ps.volume_ratio:.2f} times its prior 60-day average."),

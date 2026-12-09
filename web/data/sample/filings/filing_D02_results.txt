@@ -1,0 +1,10 @@
+---
+doc_id: FIL-D02-Q
+kind: results
+company_id: D02
+date: 2032-02-01
+source: Exchange filing
+source_type: exchange
+title: Company D02 quarterly results
+---
+Company D02 (Banking) reported its quarterly results. Revenue from operations grew 21.7% year on year. Profit after tax rose 21.7% year on year. Operating margin stood at 16.7%, up 2.5 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were elevated.

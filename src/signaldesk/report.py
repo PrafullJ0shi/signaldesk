@@ -9,7 +9,7 @@ from pathlib import Path
 def _banner(result: dict) -> str:
     d = result["dataset"]
     if d["synthetic"]:
-        return f"> **SYNTHETIC EXAMPLE DATA.** {d['label']}. Figures below are from made-up data and are not results on the official dataset.\n"
+        return f"> {d['label']}. Figures below are from made-up data and are not results on the official dataset.\n"
     return f"> Dataset: {d['label']}. Cutoff T = {d['cutoff']}.\n"
 
 

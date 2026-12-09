@@ -170,6 +170,8 @@ def portfolio_performance(result: dict, sealed_dir: str | Path, start_prices: di
         mdd = min(mdd, v / peak - 1)
     return {"days": len(dates), "portfolio_return": round(pv[-1] - 1, 4), "index_return": round(iv[-1] - 1, 4),
             "excess_return": round((pv[-1] - 1) - (iv[-1] - 1), 4), "sharpe_annualised": round(sharpe, 3),
+            "sharpe_over_window": round(sharpe / math.sqrt(252) * math.sqrt(max(len(rets), 1)), 3),
+            "sharpe_note": "annualised from a short window (sqrt(252) scaling, zero risk-free rate); treat as indicative",
             "max_drawdown": round(mdd, 4), "cash": result["portfolio"]["cash"],
             "portfolio_path": [round(v, 5) for v in pv], "index_path": [round(v, 5) for v in iv]}
 

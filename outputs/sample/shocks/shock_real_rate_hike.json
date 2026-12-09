@@ -1,0 +1,434 @@
+{
+ "scenario": {
+  "id": "real_rate_hike",
+  "title": "Real shock: rate hike",
+  "item": {
+   "doc_id": "SHOCK-RATE-HIKE",
+   "kind": "macro",
+   "company_id": "MARKET",
+   "date": "2032-02-13",
+   "source": "Central bank statement",
+   "source_type": "regulator",
+   "title": "Policy decision",
+   "text": "The Monetary Policy Committee raised the policy repo rate by 50 basis points to 7.00% with immediate effect, citing inflation risks."
+  },
+  "expect": "macro view turns negative for rate-sensitive sectors; probabilities and stress note update"
+ },
+ "comparison": {
+  "forecast_changes": [
+   {
+    "company_id": "C11",
+    "name": "Company C11",
+    "before": 0.5778,
+    "after": 0.5536,
+    "change": -0.0242
+   },
+   {
+    "company_id": "B11",
+    "name": "Company B11",
+    "before": 0.5599,
+    "after": 0.539,
+    "change": -0.0209
+   },
+   {
+    "company_id": "F11",
+    "name": "Company F11",
+    "before": 0.5757,
+    "after": 0.5579,
+    "change": -0.0178
+   },
+   {
+    "company_id": "E11",
+    "name": "Company E11",
+    "before": 0.5473,
+    "after": 0.5325,
+    "change": -0.0148
+   },
+   {
+    "company_id": "E02",
+    "name": "Company E02",
+    "before": 0.5775,
+    "after": 0.5659,
+    "change": -0.0116
+   },
+   {
+    "company_id": "B02",
+    "name": "Company B02",
+    "before": 0.5748,
+    "after": 0.5633,
+    "change": -0.0115
+   },
+   {
+    "company_id": "F23",
+    "name": "Company F23",
+    "before": 0.5518,
+    "after": 0.5403,
+    "change": -0.0115
+   },
+   {
+    "company_id": "D20",
+    "name": "Company D20",
+    "before": 0.5721,
+    "after": 0.561,
+    "change": -0.0111
+   },
+   {
+    "company_id": "D02",
+    "name": "Company D02",
+    "before": 0.578,
+    "after": 0.5674,
+    "change": -0.0106
+   },
+   {
+    "company_id": "E23",
+    "name": "Company E23",
+    "before": 0.4443,
+    "after": 0.4342,
+    "change": -0.0101
+   },
+   {
+    "company_id": "B20",
+    "name": "Company B20",
+    "before": 0.5752,
+    "after": 0.5654,
+    "change": -0.0098
+   },
+   {
+    "company_id": "D11",
+    "name": "Company D11",
+    "before": 0.5318,
+    "after": 0.522,
+    "change": -0.0098
+   },
+   {
+    "company_id": "E20",
+    "name": "Company E20",
+    "before": 0.5594,
+    "after": 0.5501,
+    "change": -0.0093
+   },
+   {
+    "company_id": "E17",
+    "name": "Company E17",
+    "before": 0.5773,
+    "after": 0.5681,
+    "change": -0.0092
+   },
+   {
+    "company_id": "D23",
+    "name": "Company D23",
+    "before": 0.4495,
+    "after": 0.4415,
+    "change": -0.008
+   },
+   {
+    "company_id": "A20",
+    "name": "Company A20",
+    "before": 0.4471,
+    "after": 0.4393,
+    "change": -0.0078
+   },
+   {
+    "company_id": "C14",
+    "name": "Company C14",
+    "before": 0.5772,
+    "after": 0.5703,
+    "change": -0.0069
+   },
+   {
+    "company_id": "A11",
+    "name": "Company A11",
+    "before": 0.5036,
+    "after": 0.4978,
+    "change": -0.0058
+   },
+   {
+    "company_id": "A23",
+    "name": "Company A23",
+    "before": 0.5211,
+    "after": 0.5162,
+    "change": -0.0049
+   },
+   {
+    "company_id": "B17",
+    "name": "Company B17",
+    "before": 0.4488,
+    "after": 0.444,
+    "change": -0.0048
+   },
+   {
+    "company_id": "F02",
+    "name": "Company F02",
+    "before": 0.5199,
+    "after": 0.5159,
+    "change": -0.004
+   },
+   {
+    "company_id": "A17",
+    "name": "Company A17",
+    "before": 0.4561,
+    "after": 0.4522,
+    "change": -0.0039
+   },
+   {
+    "company_id": "B23",
+    "name": "Company B23",
+    "before": 0.5051,
+    "after": 0.5012,
+    "change": -0.0039
+   },
+   {
+    "company_id": "F14",
+    "name": "Company F14",
+    "before": 0.4572,
+    "after": 0.4534,
+    "change": -0.0038
+   },
+   {
+    "company_id": "C17",
+    "name": "Company C17",
+    "before": 0.537,
+    "after": 0.5333,
+    "change": -0.0037
+   },
+   {
+    "company_id": "A08",
+    "name": "Company A08",
+    "before": 0.5771,
+    "after": 0.5735,
+    "change": -0.0036
+   },
+   {
+    "company_id": "C02",
+    "name": "Company C02",
+    "before": 0.5184,
+    "after": 0.515,
+    "change": -0.0034
+   },
+   {
+    "company_id": "F08",
+    "name": "Company F08",
+    "before": 0.5694,
+    "after": 0.566,
+    "change": -0.0034
+   },
+   {
+    "company_id": "C23",
+    "name": "Company C23",
+    "before": 0.4911,
+    "after": 0.4882,
+    "change": -0.0029
+   },
+   {
+    "company_id": "F17",
+    "name": "Company F17",
+    "before": 0.4759,
+    "after": 0.473,
+    "change": -0.0029
+   },
+   {
+    "company_id": "D14",
+    "name": "Company D14",
+    "before": 0.5237,
+    "after": 0.5209,
+    "change": -0.0028
+   },
+   {
+    "company_id": "F20",
+    "name": "Company F20",
+    "before": 0.5072,
+    "after": 0.5044,
+    "change": -0.0028
+   },
+   {
+    "company_id": "A02",
+    "name": "Company A02",
+    "before": 0.4976,
+    "after": 0.4951,
+    "change": -0.0025
+   },
+   {
+    "company_id": "D17",
+    "name": "Company D17",
+    "before": 0.4788,
+    "after": 0.4765,
+    "change": -0.0023
+   },
+   {
+    "company_id": "B08",
+    "name": "Company B08",
+    "before": 0.5499,
+    "after": 0.5479,
+    "change": -0.002
+   },
+   {
+    "company_id": "C20",
+    "name": "Company C20",
+    "before": 0.4941,
+    "after": 0.4922,
+    "change": -0.0019
+   },
+   {
+    "company_id": "E14",
+    "name": "Company E14",
+    "before": 0.4827,
+    "after": 0.481,
+    "change": -0.0017
+   },
+   {
+    "company_id": "A14",
+    "name": "Company A14",
+    "before": 0.4782,
+    "after": 0.4766,
+    "change": -0.0016
+   },
+   {
+    "company_id": "B14",
+    "name": "Company B14",
+    "before": 0.5076,
+    "after": 0.5063,
+    "change": -0.0013
+   },
+   {
+    "company_id": "E08",
+    "name": "Company E08",
+    "before": 0.5205,
+    "after": 0.5196,
+    "change": -0.0009
+   },
+   {
+    "company_id": "C08",
+    "name": "Company C08",
+    "before": 0.5062,
+    "after": 0.5054,
+    "change": -0.0008
+   },
+   {
+    "company_id": "D08",
+    "name": "Company D08",
+    "before": 0.4996,
+    "after": 0.4988,
+    "change": -0.0008
+   },
+   {
+    "company_id": "A05",
+    "name": "Company A05",
+    "before": 0.4565,
+    "after": 0.4565,
+    "change": 0.0
+   },
+   {
+    "company_id": "B05",
+    "name": "Company B05",
+    "before": 0.5588,
+    "after": 0.5588,
+    "change": 0.0
+   },
+   {
+    "company_id": "C05",
+    "name": "Company C05",
+    "before": 0.5321,
+    "after": 0.5321,
+    "change": 0.0
+   },
+   {
+    "company_id": "D05",
+    "name": "Company D05",
+    "before": 0.5779,
+    "after": 0.5779,
+    "change": 0.0
+   },
+   {
+    "company_id": "E05",
+    "name": "Company E05",
+    "before": 0.5742,
+    "after": 0.5742,
+    "change": 0.0
+   },
+   {
+    "company_id": "F05",
+    "name": "Company F05",
+    "before": 0.4854,
+    "after": 0.4854,
+    "change": 0.0
+   }
+  ],
+  "largest_change": {
+   "company_id": "C11",
+   "name": "Company C11",
+   "before": 0.5778,
+   "after": 0.5536,
+   "change": -0.0242
+  },
+  "n_changed": 42,
+  "portfolio_changes": [
+   {
+    "company_id": "A08",
+    "before": 0.0902,
+    "after": 0.0936
+   },
+   {
+    "company_id": "B02",
+    "before": 0.083,
+    "after": 0.0763
+   },
+   {
+    "company_id": "B05",
+    "before": 0.0,
+    "after": 0.076
+   },
+   {
+    "company_id": "B20",
+    "before": 0.0873,
+    "after": 0.0826
+   },
+   {
+    "company_id": "D02",
+    "before": 0.088,
+    "after": 0.0828
+   },
+   {
+    "company_id": "D05",
+    "before": 0.0917,
+    "after": 0.09
+   },
+   {
+    "company_id": "D20",
+    "before": 0.0788,
+    "after": 0.0
+   },
+   {
+    "company_id": "E05",
+    "before": 0.0855,
+    "after": 0.084
+   },
+   {
+    "company_id": "F08",
+    "before": 0.0954,
+    "after": 0.0987
+   },
+   {
+    "company_id": "F11",
+    "before": 0.1,
+    "after": 0.089
+   }
+  ],
+  "new_integrity_findings": [
+   {
+    "doc_id": "SHOCK-RATE-HIKE",
+    "kind": "macro",
+    "company_id": "MARKET",
+    "date": "2032-02-13",
+    "source": "Central bank statement",
+    "origin": "judge_added",
+    "status": "trusted",
+    "flags": [],
+    "reasons": [],
+    "injection": [],
+    "cluster_id": "",
+    "credibility": 1.0,
+    "excerpt": "The Monetary Policy Committee raised the policy repo rate by 50 basis points to 7.00% with immediate effect, citing inflation risks."
+   }
+  ]
+ }
+}

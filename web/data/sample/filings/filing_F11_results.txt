@@ -1,0 +1,10 @@
+---
+doc_id: FIL-F11-Q
+kind: results
+company_id: F11
+date: 2032-01-30
+source: Exchange filing
+source_type: exchange
+title: Company F11 quarterly results
+---
+Company F11 (Auto) reported its quarterly results. Revenue from operations grew 12.3% year on year. Profit after tax rose 15.9% year on year. Operating margin stood at 18.2%, up 1.6 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were elevated.

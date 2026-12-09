@@ -53,12 +53,12 @@ def commit(debate: Debate, cal: Calibration, name: str, sector: str, horizon_wee
     side = 1 if p >= 0.5 else -1
     supporting = [c.claim_id for c in verified if c.polarity * side > 0]
     opposing = [c.claim_id for c in verified if c.polarity * side < 0]
-    pct = round(p * 100)
+    pct = p * 100
     if p >= 0.5:
         direction = "beat"
-        statement = f"{pct}% chance that {name} beats the index over the next {horizon_weeks} weeks"
+        statement = f"{pct:.1f}% chance that {name} beats the index over the next {horizon_weeks} weeks"
     else:
         direction = "lag"
-        statement = f"{100 - pct}% chance that {name} lags the index over the next {horizon_weeks} weeks"
+        statement = f"{100 - pct:.1f}% chance that {name} lags the index over the next {horizon_weeks} weeks"
     return Forecast(debate.company_id, name, sector, p, raw, direction, statement, debate.evidence_score,
                     debate.disagreement, horizon_weeks, supporting, opposing)

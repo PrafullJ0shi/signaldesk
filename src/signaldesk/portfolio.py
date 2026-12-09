@@ -152,7 +152,7 @@ def build_portfolio(ds: Dataset, forecasts: list[Forecast], vols: dict[str, floa
     for cid, w in sorted(weights.items(), key=lambda kv: (-kv[1], kv[0])):
         f = fmap[cid]
         positions.append(Position(cid, f.name, f.sector, w, f.probability, vols.get(cid, 0.0),
-                                  f"{round(f.probability * 100)}% to beat the index; {len(f.supporting_claims)} verified supporting claims"))
+                                  f"{f.probability * 100:.1f}% to beat the index; {len(f.supporting_claims)} verified supporting claims"))
     cash = 1.0 - sum(weights.values())
 
     # stress tests

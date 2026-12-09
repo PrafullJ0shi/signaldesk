@@ -1,0 +1,10 @@
+---
+doc_id: FIL-C02-Q
+kind: results
+company_id: C02
+date: 2032-02-02
+source: Exchange filing
+source_type: exchange
+title: Company C02 quarterly results
+---
+Company C02 (Banking) reported its quarterly results. Revenue from operations grew 8.6% year on year. Profit after tax rose 8.3% year on year. Operating margin stood at 24.1%, up 1.0 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were easing.

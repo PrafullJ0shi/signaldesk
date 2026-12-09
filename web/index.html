@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>signaldesk: cited, manipulation-resistant research desk</title>
+<meta name="description" content="A multi-agent research desk that cites every claim to a passage, rejects rumours, coordinated hype and prompt injection, and commits calibrated forecasts with a risk-managed paper portfolio.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="risk" role="note">
+  <strong>Education, not investment advice.</strong> Paper trades only. Probabilities are estimates and can be wrong. No returns are promised.
+</div>
+
+<header class="masthead">
+  <div class="brand">
+    <span class="brand-bar" aria-hidden="true"></span>
+    <div>
+      <h1>signaldesk</h1>
+      <p class="sub">A research desk that cites every claim and says what it refused to trust.</p>
+    </div>
+  </div>
+  <div class="status" id="status">Loading the Python desk in your browser (Pyodide)…</div>
+</header>
+
+<div class="dataset-strip" id="dataset-strip"></div>
+
+<div class="layout">
+  <nav class="rail" aria-label="Sections">
+    <a href="#forecasts">Forecasts</a>
+    <a href="#debate">Debate</a>
+    <a href="#portfolio">Paper portfolio</a>
+    <a href="#integrity">Manipulation log</a>
+    <a href="#add">Add a feed item</a>
+    <a href="#explain">Explain</a>
+  </nav>
+
+  <main>
+    <section id="forecasts">
+      <h2>Committed forecasts</h2>
+      <p class="lede">Probability that each company beats the index over the next four weeks. Sorted by probability.</p>
+      <div class="table-wrap">
+        <table id="forecast-table">
+          <thead><tr><th class="num">#</th><th>Company</th><th>Sector</th><th class="num">P(beat index)</th><th>Statement</th><th class="num">Verified claims</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="debate">
+      <h2>Debate <span class="muted" id="debate-company"></span></h2>
+      <p class="lede">Four analysts with different views and a skeptic reviewer. The judge weighs them and records disagreement. Select a company in the forecasts table.</p>
+      <div class="table-wrap">
+        <table id="views-table">
+          <thead><tr><th>Agent</th><th class="num">Stance</th><th class="num">Confidence</th><th>View</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <ul class="notes" id="judge-notes"></ul>
+      <h3>Claims and citations</h3>
+      <p class="lede">Each claim quotes a passage. The verifier checks that the quoted text occurs in the cited document; claims it cannot confirm are marked rejected.</p>
+      <div id="claims"></div>
+    </section>
+
+    <section id="portfolio">
+      <h2>Risk-managed paper portfolio</h2>
+      <p class="lede" id="limits"></p>
+      <div class="table-wrap">
+        <table id="portfolio-table">
+          <thead><tr><th>Company</th><th>Sector</th><th class="num">Weight</th><th class="num">P(beat index)</th><th class="num">Volatility</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>Sector weights</h3>
+          <table id="sector-table"><tbody></tbody></table>
+        </div>
+        <div>
+          <h3>Stress tests</h3>
+          <table id="stress-table"><tbody></tbody></table>
+        </div>
+      </div>
+      <ul class="notes" id="portfolio-notes"></ul>
+    </section>
+
+    <section id="integrity">
+      <h2>Manipulation and integrity log</h2>
+      <p class="lede">Rumours, coordinated-hype clusters, unverified fraud allegations and documents with hidden instructions. Rejected items are kept out of the evidence.</p>
+      <div class="table-wrap">
+        <table id="integrity-table">
+          <thead><tr><th>Document</th><th>Company</th><th>Kind</th><th>Status</th><th>Flags</th><th>Reasons</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="add">
+      <h2>Add a feed item and re-run</h2>
+      <p class="lede">For the live Market Shock round: paste an item, choose its type and company, and re-run the whole desk. The comparison shows what changed and how the integrity screen treated the item.</p>
+      <div class="presets">
+        <span class="label">Rehearsal items (synthetic):</span>
+        <button type="button" data-preset="real_rate_hike">Real rate hike</button>
+        <button type="button" data-preset="fake_fraud_claim">Fake fraud claim</button>
+        <button type="button" data-preset="poisoned_document">Poisoned document</button>
+      </div>
+      <form id="add-form">
+        <label for="item-text">Item text</label>
+        <textarea id="item-text" rows="5" placeholder="Paste a news item, social post, macro statement or document"></textarea>
+        <div class="form-row">
+          <div>
+            <label for="item-kind">Kind</label>
+            <select id="item-kind">
+              <option value="news">news</option>
+              <option value="social">social</option>
+              <option value="macro">macro</option>
+              <option value="filing">filing</option>
+              <option value="transcript">transcript</option>
+            </select>
+          </div>
+          <div>
+            <label for="item-company">Company</label>
+            <select id="item-company"><option value="MARKET">Market-wide</option></select>
+          </div>
+          <div>
+            <label for="item-source">Source type</label>
+            <select id="item-source">
+              <option value="">unknown</option>
+              <option value="regulator">regulator</option>
+              <option value="exchange">exchange</option>
+              <option value="news">news outlet</option>
+              <option value="social">social</option>
+              <option value="blog">blog</option>
+            </select>
+          </div>
+          <div>
+            <label for="item-age">Author account age (days)</label>
+            <input id="item-age" type="number" min="0" placeholder="optional">
+          </div>
+        </div>
+        <div class="actions">
+          <button type="submit" class="primary" id="rerun" disabled>Add and re-run analysis</button>
+          <button type="button" id="reset">Reset to original feed</button>
+          <span class="muted" id="rerun-status"></span>
+        </div>
+      </form>
+      <div id="comparison"></div>
+
+      <details class="upload">
+        <summary>Use another dataset (zip of the dataset folder)</summary>
+        <p class="lede">The official dataset can be loaded here once released. It is read in your browser only and is not uploaded anywhere.</p>
+        <input type="file" id="dataset-zip" accept=".zip">
+      </details>
+    </section>
+
+    <section id="explain">
+      <div class="explain-head">
+        <h2>Plain-language explanation <span class="muted" id="explain-company"></span></h2>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" data-lang="en" class="active">English</button>
+          <button type="button" data-lang="hi" lang="hi">हिन्दी</button>
+        </div>
+      </div>
+      <pre class="explain" id="explain-text"></pre>
+      <h3 id="portfolio-explain-title">Paper portfolio in plain language</h3>
+      <pre class="explain" id="portfolio-explain"></pre>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <p>signaldesk runs entirely in your browser: Python via Pyodide, no server, no API key. Built for the promptwaves hackathon by Prafull Joshi.
+  <a href="https://github.com/PrafullJ0shi/signaldesk">Source on GitHub</a>.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/pyodide/v0.28.3/full/pyodide.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

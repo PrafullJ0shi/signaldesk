@@ -1,0 +1,10 @@
+---
+doc_id: FIL-B11-Q
+kind: results
+company_id: B11
+date: 2032-01-31
+source: Exchange filing
+source_type: exchange
+title: Company B11 quarterly results
+---
+Company B11 (Auto) reported its quarterly results. Revenue from operations grew 8.5% year on year. Profit after tax rose 3.0% year on year. Operating margin stood at 11.3%, up 0.3 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were easing.

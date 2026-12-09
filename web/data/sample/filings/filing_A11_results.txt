@@ -1,0 +1,10 @@
+---
+doc_id: FIL-A11-Q
+kind: results
+company_id: A11
+date: 2032-01-30
+source: Exchange filing
+source_type: exchange
+title: Company A11 quarterly results
+---
+Company A11 (Auto) reported its quarterly results. Revenue from operations grew 2.8% year on year. Profit after tax rose 11.8% year on year. Operating margin stood at 22.2%, up 0.2 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were elevated.

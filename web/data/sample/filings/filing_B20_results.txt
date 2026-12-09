@@ -1,0 +1,10 @@
+---
+doc_id: FIL-B20-Q
+kind: results
+company_id: B20
+date: 2032-02-02
+source: Exchange filing
+source_type: exchange
+title: Company B20 quarterly results
+---
+Company B20 (Metals) reported its quarterly results. Revenue from operations grew 8.5% year on year. Profit after tax rose 17.7% year on year. Operating margin stood at 18.2%, up 0.6 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were easing.

@@ -1,0 +1,10 @@
+---
+doc_id: FIL-A14-Q
+kind: results
+company_id: A14
+date: 2032-02-03
+source: Exchange filing
+source_type: exchange
+title: Company A14 quarterly results
+---
+Company A14 (FMCG) reported its quarterly results. Revenue from operations grew 2.9% year on year. Profit after tax fell 2.2% year on year. Operating margin stood at 19.3%, down 0.6 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were elevated.

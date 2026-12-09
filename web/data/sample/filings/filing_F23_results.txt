@@ -1,0 +1,10 @@
+---
+doc_id: FIL-F23-Q
+kind: results
+company_id: F23
+date: 2032-02-01
+source: Exchange filing
+source_type: exchange
+title: Company F23 quarterly results
+---
+Company F23 (Cement) reported its quarterly results. Revenue from operations grew 9.9% year on year. Profit after tax rose 10.1% year on year. Operating margin stood at 10.4%, up 1.6 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were elevated.

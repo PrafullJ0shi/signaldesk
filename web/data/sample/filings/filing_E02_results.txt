@@ -1,0 +1,10 @@
+---
+doc_id: FIL-E02-Q
+kind: results
+company_id: E02
+date: 2032-02-04
+source: Exchange filing
+source_type: exchange
+title: Company E02 quarterly results
+---
+Company E02 (Banking) reported its quarterly results. Revenue from operations grew 22.5% year on year. Profit after tax rose 22.5% year on year. Operating margin stood at 10.5%, up 3.2 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were easing.

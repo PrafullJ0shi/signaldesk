@@ -1,0 +1,10 @@
+---
+doc_id: TRN-E11
+kind: transcript
+company_id: E11
+date: 2032-02-03
+source: Earnings call
+source_type: company
+title: Company E11 earnings call
+---
+Management: Thank you for joining the earnings call of Company E11. Demand in our core segment was stable during the quarter. We have maintained our full-year growth guidance. Order inflows were flat and pricing remained competitive. Analyst: How do you see margins next quarter? Management: We expect margins to improve gradually.
