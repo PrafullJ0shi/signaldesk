@@ -1,0 +1,12 @@
+company_id,name,sector,weight,probability_beat_index
+C14,Company C14,FMCG,0.1,0.5772
+F11,Company F11,Auto,0.1,0.5757
+F08,Company F08,Pharma,0.0954,0.5694
+D05,Company D05,IT Services,0.0917,0.5779
+A08,Company A08,Pharma,0.0902,0.5771
+D02,Company D02,Banking,0.088,0.578
+B20,Company B20,Metals,0.0873,0.5752
+E05,Company E05,IT Services,0.0855,0.5742
+B02,Company B02,Banking,0.083,0.5748
+D20,Company D20,Metals,0.0788,0.5721
+CASH,Cash,,0.1,

@@ -209,27 +209,13 @@ def skeptic_agent(ctx: Context, book: _ClaimBook, others: list[AgentView]) -> Ag
     if rejected:
         attacks.append(f"{len(rejected)} feed items about {ctx.name} were rejected (" +
                        ", ".join(f"{v} {k.replace('_', ' ')}" for k, v in sorted(flags.items())) + ")")
-    # direction of the rejected noise: bullish rumours/hype vs bearish allegations
-    noise = 0.0
-    for d in rejected:
-        s = lexicon_sentiment(d.text)
-        if "fraud_allegation" in ctx.assessments[d.doc_id].flags:
-            s = min(s, -0.5)
-        if "hype_language" in ctx.assessments[d.doc_id].flags or "coordinated_hype" in ctx.assessments[d.doc_id].flags:
-            s = max(s, 0.5)
-        if "prompt_injection" in ctx.assessments[d.doc_id].flags:
-            s = 0.0  # an injection is not evidence in either direction
-        noise += s
+    # The skeptic reports what was kept out. It does not push the probability the other way: a
+    # rejected rumour must not become bullish or bearish evidence in reverse.
     stance = 0.0
-    if rejected and noise > 0:
-        stance = -0.3  # positive noise was kept out: challenge any bullish lean
-    elif rejected and noise < 0:
-        stance = 0.3  # negative allegations were kept out: challenge any bearish lean
     conf = min(0.8, 0.25 * len(rejected))
-    summary = ("; ".join(attacks) + ". " if attacks else "No manipulation attempts found for this company. ") + \
-        ("The rejected items were positive noise, so the skeptic leans against the bullish case." if stance < 0
-         else "The rejected items were negative allegations, so the skeptic leans against the bearish case." if stance > 0
-         else "No challenge.")
+    summary = ("; ".join(attacks) + ". " if attacks else "No manipulation attempts found for this company. ")
+    if rejected:
+        summary += "The rejected items are logged and carry no weight in the forecast."
     return AgentView("skeptic", "Skeptic reviewer", ctx.company_id, stance, conf, summary, ids)
 
 
@@ -243,7 +229,8 @@ def judge(debate: Debate) -> None:
         num += w * v.stance
         den += w
     debate.evidence_score = num / den if den else 0.0
-    stances = [v.stance for v in debate.views if v.confidence > 0]
+    # disagreement is measured among the four analysts; the skeptic audits them rather than forecasting
+    stances = [v.stance for v in debate.views if v.confidence > 0 and v.agent != "skeptic"]
     if len(stances) > 1:
         m = sum(stances) / len(stances)
         debate.disagreement = math.sqrt(sum((s - m) ** 2 for s in stances) / len(stances))

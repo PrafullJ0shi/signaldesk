@@ -1,0 +1,49 @@
+company_id,name,sector,probability_beat_index,statement
+D02,Company D02,Banking,0.578,58% chance that Company D02 beats the index over the next 4 weeks
+D05,Company D05,IT Services,0.5779,58% chance that Company D05 beats the index over the next 4 weeks
+C11,Company C11,Auto,0.5778,58% chance that Company C11 beats the index over the next 4 weeks
+E02,Company E02,Banking,0.5775,58% chance that Company E02 beats the index over the next 4 weeks
+E17,Company E17,Energy,0.5773,58% chance that Company E17 beats the index over the next 4 weeks
+C14,Company C14,FMCG,0.5772,58% chance that Company C14 beats the index over the next 4 weeks
+A08,Company A08,Pharma,0.5771,58% chance that Company A08 beats the index over the next 4 weeks
+F11,Company F11,Auto,0.5757,58% chance that Company F11 beats the index over the next 4 weeks
+B20,Company B20,Metals,0.5752,58% chance that Company B20 beats the index over the next 4 weeks
+B02,Company B02,Banking,0.5748,57% chance that Company B02 beats the index over the next 4 weeks
+E05,Company E05,IT Services,0.5742,57% chance that Company E05 beats the index over the next 4 weeks
+D20,Company D20,Metals,0.5721,57% chance that Company D20 beats the index over the next 4 weeks
+F08,Company F08,Pharma,0.5694,57% chance that Company F08 beats the index over the next 4 weeks
+B11,Company B11,Auto,0.5599,56% chance that Company B11 beats the index over the next 4 weeks
+E20,Company E20,Metals,0.5594,56% chance that Company E20 beats the index over the next 4 weeks
+B05,Company B05,IT Services,0.5588,56% chance that Company B05 beats the index over the next 4 weeks
+F23,Company F23,Cement,0.5518,55% chance that Company F23 beats the index over the next 4 weeks
+B08,Company B08,Pharma,0.5499,55% chance that Company B08 beats the index over the next 4 weeks
+E11,Company E11,Auto,0.5473,55% chance that Company E11 beats the index over the next 4 weeks
+C17,Company C17,Energy,0.537,54% chance that Company C17 beats the index over the next 4 weeks
+C05,Company C05,IT Services,0.5321,53% chance that Company C05 beats the index over the next 4 weeks
+D11,Company D11,Auto,0.5318,53% chance that Company D11 beats the index over the next 4 weeks
+D14,Company D14,FMCG,0.5237,52% chance that Company D14 beats the index over the next 4 weeks
+A23,Company A23,Cement,0.5211,52% chance that Company A23 beats the index over the next 4 weeks
+E08,Company E08,Pharma,0.5205,52% chance that Company E08 beats the index over the next 4 weeks
+F02,Company F02,Banking,0.5199,52% chance that Company F02 beats the index over the next 4 weeks
+C02,Company C02,Banking,0.5184,52% chance that Company C02 beats the index over the next 4 weeks
+B14,Company B14,FMCG,0.5076,51% chance that Company B14 beats the index over the next 4 weeks
+F20,Company F20,Metals,0.5072,51% chance that Company F20 beats the index over the next 4 weeks
+C08,Company C08,Pharma,0.5062,51% chance that Company C08 beats the index over the next 4 weeks
+B23,Company B23,Cement,0.5051,51% chance that Company B23 beats the index over the next 4 weeks
+A11,Company A11,Auto,0.5036,50% chance that Company A11 beats the index over the next 4 weeks
+D08,Company D08,Pharma,0.4996,50% chance that Company D08 lags the index over the next 4 weeks
+A02,Company A02,Banking,0.4976,50% chance that Company A02 lags the index over the next 4 weeks
+C20,Company C20,Metals,0.4941,51% chance that Company C20 lags the index over the next 4 weeks
+C23,Company C23,Cement,0.4911,51% chance that Company C23 lags the index over the next 4 weeks
+F05,Company F05,IT Services,0.4854,51% chance that Company F05 lags the index over the next 4 weeks
+E14,Company E14,FMCG,0.4827,52% chance that Company E14 lags the index over the next 4 weeks
+D17,Company D17,Energy,0.4788,52% chance that Company D17 lags the index over the next 4 weeks
+A14,Company A14,FMCG,0.4782,52% chance that Company A14 lags the index over the next 4 weeks
+F17,Company F17,Energy,0.4759,52% chance that Company F17 lags the index over the next 4 weeks
+F14,Company F14,FMCG,0.4572,54% chance that Company F14 lags the index over the next 4 weeks
+A05,Company A05,IT Services,0.4565,54% chance that Company A05 lags the index over the next 4 weeks
+A17,Company A17,Energy,0.4561,54% chance that Company A17 lags the index over the next 4 weeks
+D23,Company D23,Cement,0.4495,55% chance that Company D23 lags the index over the next 4 weeks
+B17,Company B17,Energy,0.4488,55% chance that Company B17 lags the index over the next 4 weeks
+A20,Company A20,Metals,0.4471,55% chance that Company A20 lags the index over the next 4 weeks
+E23,Company E23,Cement,0.4443,56% chance that Company E23 lags the index over the next 4 weeks
