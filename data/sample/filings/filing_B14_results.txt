@@ -1,0 +1,10 @@
+---
+doc_id: FIL-B14-Q
+kind: results
+company_id: B14
+date: 2032-02-01
+source: Exchange filing
+source_type: exchange
+title: Company B14 quarterly results
+---
+Company B14 (FMCG) reported its quarterly results. Revenue from operations grew 3.0% year on year. Profit after tax fell 3.1% year on year. Operating margin stood at 13.5%, up 0.3 percentage points from a year earlier. The company kept net debt broadly unchanged during the quarter. The board noted that input costs were easing.

@@ -1,0 +1,10 @@
+---
+doc_id: FIL-E20-Q
+kind: results
+company_id: E20
+date: 2032-01-30
+source: Exchange filing
+source_type: exchange
+title: Company E20 quarterly results
+---
+Company E20 (Metals) reported its quarterly results. Revenue from operations grew 10.3% year on year. Profit after tax rose 16.9% year on year. Operating margin stood at 21.2%, up 0.9 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were easing.

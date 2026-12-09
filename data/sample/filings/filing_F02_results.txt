@@ -1,0 +1,10 @@
+---
+doc_id: FIL-F02-Q
+kind: results
+company_id: F02
+date: 2032-01-30
+source: Exchange filing
+source_type: exchange
+title: Company F02 quarterly results
+---
+Company F02 (Banking) reported its quarterly results. Revenue from operations grew 3.7% year on year. Profit after tax fell 1.2% year on year. Operating margin stood at 9.9%, down 2.1 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were easing.

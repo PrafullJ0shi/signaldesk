@@ -1,0 +1,10 @@
+---
+doc_id: FIL-E17-Q
+kind: results
+company_id: E17
+date: 2032-02-04
+source: Exchange filing
+source_type: exchange
+title: Company E17 quarterly results
+---
+Company E17 (Energy) reported its quarterly results. Revenue from operations grew 19.1% year on year. Profit after tax rose 22.5% year on year. Operating margin stood at 15.5%, up 2.1 percentage points from a year earlier. The company kept net debt broadly unchanged during the quarter. The board noted that input costs were easing.

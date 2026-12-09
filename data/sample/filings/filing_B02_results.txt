@@ -1,0 +1,10 @@
+---
+doc_id: FIL-B02-Q
+kind: results
+company_id: B02
+date: 2032-01-31
+source: Exchange filing
+source_type: exchange
+title: Company B02 quarterly results
+---
+Company B02 (Banking) reported its quarterly results. Revenue from operations grew 13.2% year on year. Profit after tax rose 20.0% year on year. Operating margin stood at 10.4%, up 2.3 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were easing.

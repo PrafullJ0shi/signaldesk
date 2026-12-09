@@ -1,0 +1,10 @@
+---
+doc_id: FIL-D08-Q
+kind: results
+company_id: D08
+date: 2032-02-03
+source: Exchange filing
+source_type: exchange
+title: Company D08 quarterly results
+---
+Company D08 (Pharma) reported its quarterly results. Revenue from operations grew 7.0% year on year. Profit after tax rose 2.5% year on year. Operating margin stood at 17.0%, down 1.6 percentage points from a year earlier. The company reduced its net debt during the quarter. The board noted that input costs were easing.

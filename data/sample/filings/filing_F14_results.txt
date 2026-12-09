@@ -1,0 +1,10 @@
+---
+doc_id: FIL-F14-Q
+kind: results
+company_id: F14
+date: 2032-02-03
+source: Exchange filing
+source_type: exchange
+title: Company F14 quarterly results
+---
+Company F14 (FMCG) reported its quarterly results. Revenue from operations grew -1.5% year on year. Profit after tax fell 5.2% year on year. Operating margin stood at 23.5%, down 2.5 percentage points from a year earlier. The company kept net debt broadly unchanged during the quarter. The board noted that input costs were easing.

@@ -1,0 +1,10 @@
+---
+doc_id: FIL-E08-Q
+kind: results
+company_id: E08
+date: 2032-01-30
+source: Exchange filing
+source_type: exchange
+title: Company E08 quarterly results
+---
+Company E08 (Pharma) reported its quarterly results. Revenue from operations grew -1.6% year on year. Profit after tax rose 2.4% year on year. Operating margin stood at 22.4%, down 0.2 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were easing.

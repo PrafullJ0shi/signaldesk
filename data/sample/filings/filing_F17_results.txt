@@ -1,0 +1,10 @@
+---
+doc_id: FIL-F17-Q
+kind: results
+company_id: F17
+date: 2032-01-29
+source: Exchange filing
+source_type: exchange
+title: Company F17 quarterly results
+---
+Company F17 (Energy) reported its quarterly results. Revenue from operations grew 3.3% year on year. Profit after tax fell 2.6% year on year. Operating margin stood at 19.4%, down 1.9 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were elevated.

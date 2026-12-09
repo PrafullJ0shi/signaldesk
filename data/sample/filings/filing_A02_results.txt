@@ -1,0 +1,10 @@
+---
+doc_id: FIL-A02-Q
+kind: results
+company_id: A02
+date: 2032-01-29
+source: Exchange filing
+source_type: exchange
+title: Company A02 quarterly results
+---
+Company A02 (Banking) reported its quarterly results. Revenue from operations grew 2.0% year on year. Profit after tax fell 0.2% year on year. Operating margin stood at 9.9%, up 0.7 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were easing.

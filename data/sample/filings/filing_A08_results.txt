@@ -1,0 +1,10 @@
+---
+doc_id: FIL-A08-Q
+kind: results
+company_id: A08
+date: 2032-02-04
+source: Exchange filing
+source_type: exchange
+title: Company A08 quarterly results
+---
+Company A08 (Pharma) reported its quarterly results. Revenue from operations grew 13.3% year on year. Profit after tax rose 24.2% year on year. Operating margin stood at 16.4%, up 1.2 percentage points from a year earlier. The company kept net debt broadly unchanged during the quarter. The board noted that input costs were elevated.

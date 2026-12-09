@@ -1,0 +1,10 @@
+---
+doc_id: TRN-D23
+kind: transcript
+company_id: D23
+date: 2032-02-01
+source: Earnings call
+source_type: company
+title: Company D23 earnings call
+---
+Management: Thank you for joining the earnings call of Company D23. Demand in our core segment was soft during the quarter. We have cut our full-year growth guidance given weaker demand. Order inflows were flat and pricing remained competitive. Analyst: How do you see margins next quarter? Management: We expect margins to remain under pressure from input costs.

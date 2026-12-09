@@ -1,0 +1,10 @@
+---
+doc_id: FIL-F05-Q
+kind: results
+company_id: F05
+date: 2032-01-30
+source: Exchange filing
+source_type: exchange
+title: Company F05 quarterly results
+---
+Company F05 (IT Services) reported its quarterly results. Revenue from operations grew 2.8% year on year. Profit after tax rose 4.3% year on year. Operating margin stood at 12.8%, down 0.6 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were elevated.

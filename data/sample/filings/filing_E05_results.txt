@@ -1,0 +1,10 @@
+---
+doc_id: FIL-E05-Q
+kind: results
+company_id: E05
+date: 2032-01-31
+source: Exchange filing
+source_type: exchange
+title: Company E05 quarterly results
+---
+Company E05 (IT Services) reported its quarterly results. Revenue from operations grew 11.2% year on year. Profit after tax rose 10.8% year on year. Operating margin stood at 19.2%, up 1.5 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were easing.

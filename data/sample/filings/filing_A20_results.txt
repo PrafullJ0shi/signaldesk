@@ -1,0 +1,10 @@
+---
+doc_id: FIL-A20-Q
+kind: results
+company_id: A20
+date: 2032-02-02
+source: Exchange filing
+source_type: exchange
+title: Company A20 quarterly results
+---
+Company A20 (Metals) reported its quarterly results. Revenue from operations grew -7.8% year on year. Profit after tax fell 10.6% year on year. Operating margin stood at 15.8%, down 2.8 percentage points from a year earlier. The company kept net debt broadly unchanged during the quarter. The board noted that input costs were easing.

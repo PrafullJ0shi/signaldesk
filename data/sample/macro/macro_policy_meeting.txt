@@ -1,0 +1,10 @@
+---
+doc_id: MACRO-POLICY
+kind: macro
+company_id: MARKET
+date: 2032-01-26
+source: Central bank statement
+source_type: regulator
+title: Policy meeting outcome
+---
+The Monetary Policy Committee kept the policy repo rate unchanged at 6.50%. The committee said it remains focused on bringing inflation towards the target while supporting growth.

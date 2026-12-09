@@ -1,0 +1,10 @@
+---
+doc_id: FIL-A23-Q
+kind: results
+company_id: A23
+date: 2032-02-01
+source: Exchange filing
+source_type: exchange
+title: Company A23 quarterly results
+---
+Company A23 (Cement) reported its quarterly results. Revenue from operations grew 5.2% year on year. Profit after tax rose 11.3% year on year. Operating margin stood at 13.9%, down 0.5 percentage points from a year earlier. The company increased borrowings to fund expansion during the quarter. The board noted that input costs were elevated.
