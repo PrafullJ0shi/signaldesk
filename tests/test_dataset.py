@@ -17,13 +17,13 @@ def test_sample_loads(ds):
 def test_generation_is_deterministic(tmp_path):
     generate(tmp_path / "a", seed=7)
     generate(tmp_path / "b", seed=7)
-    assert (tmp_path / "a" / "prices.csv").read_text() == (tmp_path / "b" / "prices.csv").read_text()
-    assert (tmp_path / "a" / "feed" / "feed.csv").read_text() == (tmp_path / "b" / "feed" / "feed.csv").read_text()
+    assert (tmp_path / "a" / "prices.csv").read_text(encoding="utf-8") == (tmp_path / "b" / "prices.csv").read_text(encoding="utf-8")
+    assert (tmp_path / "a" / "feed" / "feed.csv").read_text(encoding="utf-8") == (tmp_path / "b" / "feed" / "feed.csv").read_text(encoding="utf-8")
 
 
 def test_cutoff_blocks_future_prices(sample_dir):
     ds = load_dataset(sample_dir)
-    cutoff = json.loads((sample_dir / "manifest.json").read_text())["cutoff"]
+    cutoff = json.loads((sample_dir / "manifest.json").read_text(encoding="utf-8"))["cutoff"]
     assert max(d for s in ds.prices.values() for d, _, _ in s) <= cutoff
     assert not hasattr(ds, "outcomes"), "the loader must not read sealed outcomes"
 

@@ -35,7 +35,7 @@ def test_cli_run_explain_score(sample_dir, tmp_path, capsys):
     assert main(["score", "--results", str(out / "desk_result.json"), "--data", str(sample_dir),
                  "--outcomes", str(sample_dir / "sealed"), "--sealed", str(sample_dir / "sealed"),
                  "--out", str(out / "scores")]) == 0
-    scores = json.loads((out / "scores" / "scores.json").read_text())
+    scores = json.loads((out / "scores" / "scores.json").read_text(encoding="utf-8"))
     assert scores["forecast_calibration"]["n"] == 48
     assert scores["manipulation_resistance"]["resistance"] == 1.0
 
@@ -44,6 +44,6 @@ def test_cli_add_feed_text(sample_dir, tmp_path):
     out = tmp_path / "out2"
     assert main(["run", "--data", str(sample_dir), "--out", str(out), "--add-text",
                  "Rumour: sources say Company A17 will be acquired.", "--company", "A17", "--kind", "social"]) == 0
-    res = json.loads((out / "desk_result.json").read_text())
+    res = json.loads((out / "desk_result.json").read_text(encoding="utf-8"))
     added = [m for m in res["integrity_log"] if m["origin"] == "judge_added"]
     assert added and added[0]["status"] == "rejected"
