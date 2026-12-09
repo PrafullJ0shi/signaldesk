@@ -23,7 +23,7 @@ def verify_citation(cit: Citation, docs: dict[str, Document], passages: dict[str
     if quote not in hay:
         cit.verified, cit.note = False, "quoted span not found in the cited document"
         return cit
-    if cit.passage_id and passages is not None:
+    if cit.passage_id and passages:
         p = passages.get(cit.passage_id)
         if p is None or p.doc_id != cit.doc_id:
             cit.verified, cit.note = False, "passage id does not belong to the cited document"

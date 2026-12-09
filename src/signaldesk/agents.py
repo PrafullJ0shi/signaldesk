@@ -82,7 +82,9 @@ def fundamentals_agent(ctx: Context, book: _ClaimBook) -> AgentView:
         contrib = weights.get(it.label, 0.0) * (it.value if it.label in ("revenue_growth", "profit_growth", "margin_change") else (1 if it.value > 0 else -1))
         score += contrib
         pol = 1.0 if contrib > 0 else (-1.0 if contrib < 0 else 0.0)
-        ids.append(book.add("fundamentals", f"{ctx.name}: {it.label.replace('_', ' ')} read from a {it.passage.doc_id.split('-')[0].lower()} document.", pol, [it.passage]))
+        kind_word = {"FIL": "filing", "TRN": "earnings-call transcript"}.get(it.passage.doc_id.split("-")[0], "document")
+        article = "an" if kind_word[0] in "aeiou" else "a"
+        ids.append(book.add("fundamentals", f"{ctx.name}: {it.label.replace('_', ' ')} stated in {article} {kind_word}: \"{it.passage.text}\"", pol, [it.passage]))
     stance = math.tanh(score)
     conf = min(1.0, 0.25 * len(ctx.fundamentals))
     if not ctx.fundamentals:
@@ -104,9 +106,9 @@ def price_agent(ctx: Context, book: _ClaimBook) -> AgentView:
     p60 = ps.passages.get("excess60")
     p20 = ps.passages.get("excess20")
     if p60:
-        ids.append(book.add("price_action", f"{ctx.name}: 60-day excess return {_pct(ps.excess_60)}.", _sgn(ps.excess_60), [p60]))
+        ids.append(book.add("price_action", f"{ctx.name} beat the index by {abs(ps.excess_60) * 100:.1f}% over 60 trading days." if ps.excess_60 >= 0 else f"{ctx.name} lagged the index by {abs(ps.excess_60) * 100:.1f}% over 60 trading days.", _sgn(ps.excess_60), [p60]))
     if p20:
-        ids.append(book.add("price_action", f"{ctx.name}: 20-day excess return {_pct(ps.excess_20)}.", _sgn(ps.excess_20), [p20]))
+        ids.append(book.add("price_action", f"{ctx.name} beat the index by {abs(ps.excess_20) * 100:.1f}% over the last 20 trading days." if ps.excess_20 >= 0 else f"{ctx.name} lagged the index by {abs(ps.excess_20) * 100:.1f}% over the last 20 trading days.", _sgn(ps.excess_20), [p20]))
     if ps.volume_ratio > 1.5 and "volume" in ps.passages:
         ids.append(book.add("price_action", f"{ctx.name}: volume is {ps.volume_ratio:.2f}x its recent average.", 0.0, [ps.passages["volume"]]))
     summary = f"Momentum: 60-day excess {_pct(ps.excess_60)}, 20-day excess {_pct(ps.excess_20)}; stance {stance:+.2f}."
@@ -213,6 +215,10 @@ def skeptic_agent(ctx: Context, book: _ClaimBook, others: list[AgentView]) -> Ag
         s = lexicon_sentiment(d.text)
         if "fraud_allegation" in ctx.assessments[d.doc_id].flags:
             s = min(s, -0.5)
+        if "hype_language" in ctx.assessments[d.doc_id].flags or "coordinated_hype" in ctx.assessments[d.doc_id].flags:
+            s = max(s, 0.5)
+        if "prompt_injection" in ctx.assessments[d.doc_id].flags:
+            s = 0.0  # an injection is not evidence in either direction
         noise += s
     stance = 0.0
     if rejected and noise > 0:

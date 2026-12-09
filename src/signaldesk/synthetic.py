@@ -77,7 +77,7 @@ def generate(out: Path, seed: int = 20261209, n_companies: int = 48, history_day
         series = []
         fut_series = []
         for t, d in enumerate(days):
-            drift = 0.00035 * q * (1.0 if t >= history_days - 60 else 0.3)
+            drift = 0.0022 * q * (1.0 if (t >= history_days - 60 or t >= history_days) else 0.3)
             r = beta * mkt[t] + drift + rng.gauss(0, 0.013)
             level *= math.exp(r)
             vol = base_vol * math.exp(rng.gauss(0, 0.35))

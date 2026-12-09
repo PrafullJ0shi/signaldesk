@@ -17,9 +17,9 @@ from .models import Document, Passage
 from .retrieval import split_passages
 from .textutil import tokens
 
-POS_WORDS = {"grew", "growth", "rose", "improved", "healthy", "raised", "steady", "strong", "record", "beat",
+POS_WORDS = {"multibagger", "massive", "surge", "rally", "bullish", "grew", "growth", "rose", "improved", "healthy", "raised", "steady", "strong", "record", "beat",
              "upgrade", "gains", "profit", "expansion", "robust", "recovery", "up"}
-NEG_WORDS = {"fell", "decline", "declined", "slowing", "soft", "cut", "weak", "pressure", "loss", "downgrade",
+NEG_WORDS = {"fraud", "scam", "crash", "bearish", "fell", "decline", "declined", "slowing", "soft", "cut", "weak", "pressure", "loss", "downgrade",
              "miss", "drop", "dropped", "under", "elevated", "concern", "concerns", "down"}
 
 
